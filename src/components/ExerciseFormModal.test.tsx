@@ -37,7 +37,7 @@ describe('ExerciseFormModal', () => {
     expect(onSaved).toHaveBeenCalledWith('Ejercicio agregado al catálogo.');
   });
 
-  it('deshabilita el tipo de registro cuando el ejercicio ya está en uso (RN-46)', async () => {
+  it('deshabilita el tipo de registro cuando el ejercicio ya está en uso (RN-06)', async () => {
     const user = userEvent.setup();
     const onClose = vi.fn();
     const onSaved = vi.fn();

@@ -17,7 +17,7 @@ const sampleRutina: RutinaResumen = {
 };
 
 describe('AssignRoutineModal', () => {
-  it('valida fechaFin >= fechaInicio (RN-14) y asigna rutina', async () => {
+  it('valida fechaFin >= fechaInicio (RN-16) y asigna rutina', async () => {
     const user = userEvent.setup();
     const onClose = vi.fn();
     const onAssigned = vi.fn();
